@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trade Journal</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background: #f5f5f5;
+        }
+        header {
+            background: #1a237e;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        nav {
+            background: #283593;
+            padding: 10px;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        .container {
+            max-width: 900px;
+            margin: auto;
+            background: white;
+            padding: 20px;
+            margin-top: 20px;
+            border-radius: 10px;
+        }
+        .entry {
+            border-left: 4px solid #1a237e;
+            padding: 10px 15px;
+            margin-bottom: 15px;
+            background: #eef1ff;
+            border-radius: 5px;
+        }
+        footer {
+            text-align: center;
+            padding: 15px;
+            background: #1a237e;
+            color: white;
+            margin-top: 40px;
+        }
+        .btn {
+            padding: 10px 20px;
+            background: #1a237e;
+            color: white;
+            border-radius: 5px;
+            border: none;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Trade Journal</h1>
+    <p>Track your trades. Improve your strategy.</p>
+</header>
+
+<nav>
+    <a href="#journal">Journal</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<div class="container" id="journal">
+    <h2>Trade Entries</h2>
+
+    <div class="entry">
+        <h3>Trade #1 - BTC/USDT</h3>
+        <p><strong>Type:</strong> Long</p>
+        <p><strong>Entry:</strong> 92,000</p>
+        <p><strong>Exit:</strong> 93,500</p>
+        <p><strong>Profit:</strong> +1.63%</p>
+        <p><strong>Notes:</strong> Entered after breakout confirmation.</p>
+    </div>
+
+    <div class="entry">
+        <h3>Trade #2 - ETH/USDT</h3>
+        <p><strong>Type:</strong> Short</p>
+        <p><strong>Entry:</strong> 3,450</p>
+        <p><strong>Exit:</strong> 3,380</p>
+        <p><strong>Profit:</strong> +2.03%</p>
+        <p><strong>Notes:</strong> Reversal from resistance zone.</p>
+    </div>
+
+    <button class="btn">Add New Entry</button>
+</div>
+
+<div class="container" id="about">
+    <h2>About</h2>
+    <p>This trade journal helps you track your trading performance, review your mistakes, and optimize your strategy. Consistency and documentation are key to becoming a profitable trader.</p>
+</div>
+
+<div class="container" id="contact">
+    <h2>Contact</h2>
+    <p>Email: support@tradejournal.com</p>
+    <p>Phone: +91 98765 43210</p>
+</div>
+
+<footer>
+    <p>&copy; 2025 Trade Journal. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
